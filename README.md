@@ -1,4 +1,4 @@
-# Vulnerable MERN Stack Web Application
+# VulnForge: An OWASP-Based Vulnerable Web Application Lab
 
 ⚠️ **WARNING: THIS APPLICATION IS INTENTIONALLY VULNERABLE FOR EDUCATIONAL PURPOSES ONLY** ⚠️
 
